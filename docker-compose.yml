@@ -1,0 +1,10 @@
+version: '3.4'
+
+services:
+  mycloudproject:
+    image: ${DOCKER_REGISTRY-}mycloudproject
+    build:
+      context: .
+      dockerfile: MyCloudProject/Dockerfile
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}

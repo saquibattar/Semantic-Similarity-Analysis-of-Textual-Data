@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Environment variables
+.env
+
+# User settings
+*.user
+*.suo
+
+# Logs
+*.log
